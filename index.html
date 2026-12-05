@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>board — Commands</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="assets/favicon.png">
+<meta property="og:title" content="board — Commands">
+<meta property="og:description" content="Every public command of the board Discord bot.">
+<meta name="description" content="Every public command of the board Discord bot.">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<div class="wrap">
+<header class="hero">
+<div class="hl"><img class="logo" alt="board logo" src="assets/logo.png"></div>
+<div class="ht">
+<h1>board</h1>
+<p class="tag">Commands list</p>
+<p class="tag pf">default prefix : <b>,</b></p>
+<div class="stats"><span class="pill"><b id="nc">0</b> commands</span><span class="pill"><b id="nk">0</b> modules</span></div>
+</div>
+</header>
+<div class="bar">
+<input id="q" class="search" type="search" placeholder="Search commands…" autocomplete="off" aria-label="Search commands">
+<div class="chips" id="chips"></div>
+</div>
+<p class="legend"><b>( )</b> required · <b>&lt; &gt;</b> or <b>[ ]</b> optional · tap a command to see its syntax</p>
+<main id="list"></main>
+<p class="empty" id="empty">No commands found.</p>
+<footer>Owner and developer commands are not listed.<br>Each server can change the prefix with <b>,prefix set</b>.</footer>
+</div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/stars.js"></script>
+</body>
+</html>
